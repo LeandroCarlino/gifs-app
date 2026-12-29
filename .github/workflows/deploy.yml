@@ -34,7 +34,7 @@ jobs:
         run: |
           node -e "require('fs').writeFileSync('public/config.json', JSON.stringify({ giphyApiKey: process.env.GIPHY_API_KEY || '' }))"
 
-      - run: npx ng build --base-href /gifsApp/
+      - run: npx ng build --base-href /gifs-app/
 
       - name: Fallback de rutas para una SPA
         run: cp dist/gifs-app/browser/index.html dist/gifs-app/browser/404.html
