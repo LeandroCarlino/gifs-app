@@ -27,6 +27,8 @@ jobs:
 
       - run: npm ci
 
+      - run: npm test -- --watch=false
+
       # La key vive en un secret, nunca en el repo.
       - name: Escribir config.json con la API key
         env:
