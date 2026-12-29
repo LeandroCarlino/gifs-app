@@ -2,7 +2,7 @@
 
 Buscador de GIFs por palabra o etiqueta, con historial local y visor a pantalla completa. Reescrita en **Angular 22** (standalone + signals) sobre la API de Giphy.
 
-**Demo:** https://leandrocarlino.github.io/gifsApp/
+**Demo:** https://leandrocarlino.github.io/gifs-app/
 
 ## La API key
 
